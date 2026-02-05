@@ -14,7 +14,7 @@ const sectionLabels = {
   ecosystem: "The Ecosystem",
   industrialServices: "Industrial Services",
   industrialProducts: "Industrial Products",
-  aiTransformation: "AI Transformation",
+  aiTransformation: "Nexus AI",
   softwareProducts: "Software Products",
   oilfieldIndex: "Oilfield Index",
   orgFlywheel: "Org & Flywheel",
@@ -294,7 +294,7 @@ export default function NexusStrategy() {
               Nexus Industrial Group is a holding company with three operating divisions —{" "}
               <strong style={{ color: "#0a7aff" }}>Industrial Services</strong>,{" "}
               <strong style={{ color: "#ff9800" }}>Industrial Products</strong>, and{" "}
-              <strong style={{ color: "#00c853" }}>AI Transformation</strong>{" "}
+              <strong style={{ color: "#00c853" }}>Nexus AI</strong>{" "}
               — plus emerging software products and the{" "}
               <strong style={{ color: "#7c4dff" }}>Oilfield Index</strong> marketplace. AI
               Transformation serves as the top-of-funnel lead generation engine, surfacing
@@ -796,7 +796,7 @@ export default function NexusStrategy() {
                 margin: "10px 0 14px",
               }}
             >
-              AI Transformation engagements naturally uncover sourcing opportunities when
+              Nexus AI engagements naturally uncover sourcing opportunities when
               analyzing supply chain, procurement, and operations:
             </p>
             <div
@@ -869,9 +869,9 @@ export default function NexusStrategy() {
       {active === "aiTransformation" && (
         <div style={{ display: "grid", gap: 18 }}>
           <Card>
-            <SectionTitle>AI Transformation</SectionTitle>
+            <SectionTitle>Nexus AI</SectionTitle>
             <p style={{ fontSize: 14, lineHeight: 1.7, color: "#444", margin: 0 }}>
-              AI Transformation is the practice of integrating AI into how your business
+              Nexus AI is the practice of integrating AI into how your business
               functions — adopted by real people, driving real results.
             </p>
             <div
@@ -2053,7 +2053,7 @@ export default function NexusStrategy() {
                     },
                     {
                       moat: "Nexus Ecosystem",
-                      desc: "AI Transformation consulting feeds qualified buyers and suppliers directly into the platform. No cold-start problem — built-in demand generation from services.",
+                      desc: "Nexus AI consulting feeds qualified buyers and suppliers directly into the platform. No cold-start problem — built-in demand generation from services.",
                     },
                     {
                       moat: "Automated Follow-Up",
@@ -2122,7 +2122,7 @@ export default function NexusStrategy() {
                     sub: "Sourcing",
                   },
                   {
-                    label: "AI Transformation",
+                    label: "Nexus AI",
                     color: "#00c853",
                     sub: "Consulting & Engineering",
                   },
@@ -2201,7 +2201,7 @@ export default function NexusStrategy() {
           <Card accent="#00c853">
             <Label color="#00c853">Lead Generation Flywheel</Label>
             <p style={{ fontSize: 13, color: "#666", lineHeight: 1.6, margin: "10px 0" }}>
-              AI Transformation sits at the top of the funnel. Every engagement surfaces pain
+              Nexus AI sits at the top of the funnel. Every engagement surfaces pain
               points that feed the other two divisions, software products, and the Oilfield Index
               marketplace.
             </p>
@@ -2221,7 +2221,7 @@ export default function NexusStrategy() {
                 Top of Funnel — Division 3
               </div>
               <div style={{ fontWeight: 800, fontSize: 16, color: "#00c853" }}>
-                AI Transformation
+                Nexus AI
               </div>
               <div style={{ fontSize: 11, color: "#666" }}>
                 Readiness · Education · Discovery · Point Solutions · Engineering · Diligence
